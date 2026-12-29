@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8.0
+# nur für tools/ (Training) und die Gegenrechnung in den Tests; die App selbst braucht beides nicht
+numpy>=2.0
+scipy>=1.11

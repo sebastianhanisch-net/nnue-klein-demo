@@ -1,0 +1,42 @@
+[
+ {
+  "tiefe": 1,
+  "h": 64,
+  "stellungen": 12,
+  "bewertungen": 952,
+  "fort": 4399,
+  "fort_gesamt": 8436,
+  "neu": 28008,
+  "gleich": true
+ },
+ {
+  "tiefe": 2,
+  "h": 64,
+  "stellungen": 12,
+  "bewertungen": 2803,
+  "fort": 14541,
+  "fort_gesamt": 28720,
+  "neu": 81340,
+  "gleich": true
+ },
+ {
+  "tiefe": 3,
+  "h": 64,
+  "stellungen": 12,
+  "bewertungen": 6789,
+  "fort": 43822,
+  "fort_gesamt": 87282,
+  "neu": 195209,
+  "gleich": true
+ },
+ {
+  "tiefe": 4,
+  "h": 64,
+  "stellungen": 12,
+  "bewertungen": 12112,
+  "fort": 80348,
+  "fort_gesamt": 160334,
+  "neu": 346729,
+  "gleich": true
+ }
+]
